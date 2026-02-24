@@ -52,7 +52,7 @@ Built with **React (frontend)** + **Django REST Framework (backend)**.
 
 | Step | Command |
 |------|---------|
-| Clone the repo | `git clone https://github.com/Andyhub99/real-estate-chatbot.git` |
+| Clone the repo | `git clone https://github.com/pvenkatesh282675-opsreal-estate-chatbot.git` |
 | Go into project folder | `cd real-estate-chatbot` |
 
 ## ⚛️ Frontend Setup (React)
@@ -87,4 +87,4 @@ Once the server is running, you can access the backend at:
 
 
 **Anuj Prashant Patil**  
-GitHub: [https://github.com/Andyhub99](https://github.com/Andyhub99)
+GitHub: [https://github.com/pvenkatesh282675-ops](https://github.com/pvenkatesh282675-ops)
